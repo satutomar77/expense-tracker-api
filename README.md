@@ -99,11 +99,13 @@ test the endpoints.
 
 ### Authentication
 
-  Method   Endpoint         Description
-  -------- ---------------- ------------------------------------
-  POST     `/auth/signup`   Register a user
-  POST     `/auth/login`    Log in and receive an access token
-  GET      `/auth/me`       Get the current user's details
+### Authentication Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | `/auth/signup` | Register a new user account |
+| POST | `/auth/login` | Authenticate a user and receive a JWT access token |
+| GET | `/auth/me` | Retrieve the currently authenticated user's details |
 
 ### Expenses
 
