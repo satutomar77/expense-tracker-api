@@ -1,0 +1,16 @@
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
+SQLAlchemy==2.1.9
+pydantic[email]==2.14.4
+PyJWT==2.7.0
+bcrypt==5.1.0
+python-multipart==0.0.34
+psycopg2-binary==2.9.13
+
+# FastAPI 0.165.1 pulls in opentelemetry-api; 1.46.0 breaks it at request time,
+# so keep this pinned until FastAPI/OpenTelemetry fix the incompatibility.
+opentelemetry-api==1.45.3
+
+# testing
+pytest==9.2.0
+httpx==0.29.0
