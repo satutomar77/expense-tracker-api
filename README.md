@@ -107,19 +107,29 @@ test the endpoints.
 | POST | `/auth/login` | Authenticate a user and receive a JWT access token |
 | GET | `/auth/me` | Retrieve the currently authenticated user's details |
 
-### Expenses
+### Expenses Endpoints
 
-  Method   Endpoint                   Description
-  -------- -------------------------- ----------------------------------------------
-  POST     `/expenses`                Create an expense
-  GET      `/expenses`                List expenses, with filtering and pagination
-  GET      `/expenses/{expense_id}`   Get one expense
-  PATCH    `/expenses/{expense_id}`   Update an expense
-  DELETE   `/expenses/{expense_id}`   Delete an expense
-  GET      `/expenses/summary`        Get a monthly summary
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | `/expenses` | Create a new expense |
+| GET | `/expenses` | Retrieve expenses with filtering and pagination |
+| GET | `/expenses/{expense_id}` | Retrieve a specific expense |
+| PATCH | `/expenses/{expense_id}` | Update an existing expense |
+| DELETE | `/expenses/{expense_id}` | Delete an expense |
+| GET | `/expenses/summary` | Generate a monthly expense summary |
 
-The `GET /expenses` endpoint supports `category`, `start_date`,
-`end_date`, `search`, `page`, and `page_size` parameters.
+#### Query Parameters
+
+The `GET /expenses` endpoint supports the following query parameters:
+
+| Parameter | Description |
+|-----------|-------------|
+| `category` | Filter expenses by category |
+| `start_date` | Filter expenses from a specific date |
+| `end_date` | Filter expenses up to a specific date |
+| `search` | Search expenses by title or notes |
+| `page` | Specify the page number |
+| `page_size` | Specify the number of records per page |
 
 ## Run tests
 
